@@ -1,0 +1,63 @@
+<?xml version="1.0" ?>
+<!--
+  Synthetic Nessus export. Hand written for testing the parser.
+  Host is in the RFC 5737 documentation range. No real scan data.
+-->
+<NessusClientData_v2>
+  <Policy>
+    <policyName>Synthetic Lab Policy</policyName>
+  </Policy>
+  <Report name="Synthetic Lab Scan">
+    <ReportHost name="192.0.2.10">
+      <HostProperties>
+        <tag name="host-ip">192.0.2.10</tag>
+        <tag name="operating-system">Microsoft Windows 10 Enterprise</tag>
+      </HostProperties>
+
+      <ReportItem port="0" pluginID="900001" pluginName="Synthetic Critical Finding" pluginFamily="Windows" severity="4">
+        <description>Placeholder critical finding for parser testing.</description>
+      </ReportItem>
+      <ReportItem port="0" pluginID="900002" pluginName="Synthetic Critical Finding B" pluginFamily="Windows" severity="4">
+        <description>Placeholder critical finding for parser testing.</description>
+      </ReportItem>
+      <ReportItem port="0" pluginID="900003" pluginName="Synthetic High Finding" pluginFamily="Windows" severity="3">
+        <description>Placeholder high finding for parser testing.</description>
+      </ReportItem>
+      <ReportItem port="443" pluginID="900004" pluginName="Synthetic Medium Finding" pluginFamily="General" severity="2">
+        <description>Placeholder medium finding for parser testing.</description>
+      </ReportItem>
+      <ReportItem port="0" pluginID="900005" pluginName="Synthetic Low Finding" pluginFamily="General" severity="1">
+        <description>Placeholder low finding for parser testing.</description>
+      </ReportItem>
+      <ReportItem port="0" pluginID="900006" pluginName="Synthetic Informational" pluginFamily="General" severity="0">
+        <description>Placeholder informational item for parser testing.</description>
+      </ReportItem>
+
+      <ReportItem port="0" pluginID="21157" pluginName="Windows Compliance Checks" pluginFamily="Policy Compliance" severity="3">
+        <cm:compliance-check-name xmlns:cm="http://www.nessus.org/cm">Security event log size</cm:compliance-check-name>
+        <cm:compliance-result xmlns:cm="http://www.nessus.org/cm">FAILED</cm:compliance-result>
+        <cm:compliance-reference xmlns:cm="http://www.nessus.org/cm">WN10-AU-000505</cm:compliance-reference>
+      </ReportItem>
+      <ReportItem port="0" pluginID="21157" pluginName="Windows Compliance Checks" pluginFamily="Policy Compliance" severity="3">
+        <cm:compliance-check-name xmlns:cm="http://www.nessus.org/cm">Guest account renamed</cm:compliance-check-name>
+        <cm:compliance-result xmlns:cm="http://www.nessus.org/cm">FAILED</cm:compliance-result>
+        <cm:compliance-reference xmlns:cm="http://www.nessus.org/cm">WN10-SO-000025</cm:compliance-reference>
+      </ReportItem>
+      <ReportItem port="0" pluginID="21157" pluginName="Windows Compliance Checks" pluginFamily="Policy Compliance" severity="0">
+        <cm:compliance-check-name xmlns:cm="http://www.nessus.org/cm">Guest account disabled</cm:compliance-check-name>
+        <cm:compliance-result xmlns:cm="http://www.nessus.org/cm">PASSED</cm:compliance-result>
+        <cm:compliance-reference xmlns:cm="http://www.nessus.org/cm">WN10-SO-000010</cm:compliance-reference>
+      </ReportItem>
+      <ReportItem port="0" pluginID="21157" pluginName="Windows Compliance Checks" pluginFamily="Policy Compliance" severity="0">
+        <cm:compliance-check-name xmlns:cm="http://www.nessus.org/cm">Password history size</cm:compliance-check-name>
+        <cm:compliance-result xmlns:cm="http://www.nessus.org/cm">PASSED</cm:compliance-result>
+        <cm:compliance-reference xmlns:cm="http://www.nessus.org/cm">WN10-AC-000020</cm:compliance-reference>
+      </ReportItem>
+      <ReportItem port="0" pluginID="21157" pluginName="Windows Compliance Checks" pluginFamily="Policy Compliance" severity="2">
+        <cm:compliance-check-name xmlns:cm="http://www.nessus.org/cm">Legacy audit policy check</cm:compliance-check-name>
+        <cm:compliance-result xmlns:cm="http://www.nessus.org/cm">WARNING</cm:compliance-result>
+        <cm:compliance-reference xmlns:cm="http://www.nessus.org/cm">OTHER-000001</cm:compliance-reference>
+      </ReportItem>
+    </ReportHost>
+  </Report>
+</NessusClientData_v2>

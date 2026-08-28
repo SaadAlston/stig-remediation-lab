@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+build/
+
+# Never commit real scan exports
+scans/
+*.nessus
+!samples/*.nessus
+.tmp/
